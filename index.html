@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dudu ♡ Nhomi — Forever</title>
+<meta name="theme-color" content="#ff729d">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pacifico&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0d0710;color:#fff;font-family:"DM Sans",sans-serif;overflow-x:hidden}
+button{font:inherit}.hide{display:none!important}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 45%,#48213c,#120912 65%);display:grid;place-items:center;text-align:center;transition:1s}
+.introbox{padding:30px}.introheart{font-size:90px;filter:drop-shadow(0 0 25px #ff5f99);animation:pulse 1.5s infinite}.introbox h1{font-family:Pacifico;font-size:clamp(2.7rem,8vw,5.5rem);margin:10px 0}.introbox p{opacity:.8;font-size:1.05rem}
+#open{border:1px solid #ff91b7;background:#ff6f9d;color:#fff;border-radius:999px;padding:15px 30px;cursor:pointer;box-shadow:0 0 35px #ff4e904d;transition:.25s}#open:hover{transform:scale(1.05)}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:2}
+nav{position:fixed;z-index:20;top:0;left:0;right:0;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;background:#0d071099;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff10}
+.logo{font-family:Pacifico;color:#ff9abd;font-size:1.25rem}.navlinks a{color:#fff;text-decoration:none;margin-left:22px;font-size:.9rem;opacity:.85}.navlinks a:hover{color:#ff9abd}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:120px 7% 70px;background:radial-gradient(circle at 75% 40%,#7b3159 0,#30162b 34%,#0d0710 72%);position:relative}
+.hero h1{font-family:Pacifico;font-size:clamp(4rem,9vw,8rem);line-height:.9;margin:0;color:#ffd8e6;text-shadow:0 0 30px #ff5f9a88}.hero h1 span{color:#ff78a7}.hero p{max-width:560px;font-size:1.2rem;line-height:1.8;color:#f9dce7}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{border:0;border-radius:999px;padding:15px 24px;background:#ff709f;color:white;cursor:pointer;box-shadow:0 12px 30px #ff568544;transition:.25s}.btn:hover{transform:translateY(-3px)}.btn.ghost{background:#ffffff0d;border:1px solid #ffffff24;box-shadow:none}
+.photo-wrap{position:relative;max-width:570px;margin:auto}.photo-wrap img{width:100%;border-radius:30px;border:7px solid #fff;box-shadow:0 25px 80px #000b;transform:rotate(1deg)}.badge{position:absolute;bottom:-20px;left:30px;background:#fff;color:#70223f;padding:12px 18px;border-radius:999px;box-shadow:0 10px 30px #0007;font-weight:bold}
+section{padding:100px 7%;position:relative}.section-title{text-align:center;font-family:Pacifico;font-size:3rem;color:#ff91b7;margin:0 0 8px}.section-sub{text-align:center;color:#c99bad;margin:0 auto 50px}
+.card{background:#ffffff08;border:1px solid #ffffff12;border-radius:28px;backdrop-filter:blur(12px);box-shadow:0 20px 60px #0005}
+.timeline{max-width:1000px;margin:auto;position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.timeline:before{content:"";position:absolute;top:24px;left:6%;right:6%;height:2px;background:linear-gradient(90deg,#ff709f,#ffd1df,#ff709f)}.event{text-align:center;position:relative;padding:0 8px}.dot{width:50px;height:50px;margin:auto;border-radius:50%;display:grid;place-items:center;background:#25101e;border:2px solid #ff79a5;box-shadow:0 0 25px #ff679644;position:relative;z-index:1}.event h3{font-size:1rem;margin:18px 0 8px}.event p{font-size:.85rem;color:#c99bad;line-height:1.5}
+.memories{background:linear-gradient(#0d0710,#170b15)}.gallery{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.memory{position:relative;overflow:hidden;border-radius:22px;cursor:pointer}.memory img{width:100%;display:block;aspect-ratio:1;object-fit:cover;transition:.5s}.memory:hover img{transform:scale(1.08)}.memory:after{content:"♡";position:absolute;inset:auto 15px 10px auto;font-size:30px;text-shadow:0 2px 10px #000}
+.reasons{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.reason{padding:28px;text-align:center;cursor:pointer;transition:.25s}.reason:hover{transform:translateY(-5px);border-color:#ff719f66}.reason .icon{font-size:2.3rem}.reason p{color:#d6afbd;line-height:1.6}
+.letter{background:radial-gradient(circle at 50% 20%,#3d172f,#0d0710 65%)}.envelope{max-width:760px;margin:auto;padding:45px;text-align:center;position:relative}.lettertext{font-family:Pacifico;font-size:clamp(1.7rem,4vw,3rem);line-height:1.5;color:#ffe1eb}.seal{font-size:50px;margin-bottom:15px}
+.secret{max-width:800px;margin:50px auto 0;text-align:center}.secret button{width:90px;height:90px;border-radius:50%;border:1px solid #ff82aa;background:#ff5f9340;color:white;font-size:38px;cursor:pointer;animation:pulse 2s infinite}
+.music{background:linear-gradient(135deg,#17102a,#31172e)}.player{max-width:700px;margin:auto;padding:35px;text-align:center}.disc{font-size:80px;animation:spin 8s linear infinite;animation-play-state:paused}.disc.play{animation-play-state:running}audio{width:100%;margin-top:15px}
+.final{text-align:center;min-height:80vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#5b2346,#0d0710 65%)}.final h2{font-family:Pacifico;font-size:clamp(3rem,8vw,6rem);color:#ffd9e6;margin:0}.final p{font-size:1.2rem;color:#d9afc0}
+#modal{position:fixed;inset:0;background:#000b;z-index:80;display:grid;place-items:center;padding:25px}.modalbox{max-width:700px;width:100%;padding:25px;position:relative}.modalbox img{width:100%;border-radius:18px}.close{position:absolute;right:15px;top:10px;border:0;background:#ff719f;color:white;width:42px;height:42px;border-radius:50%;cursor:pointer}
+#toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%) translateY(30px);opacity:0;background:#fff;color:#59243c;padding:13px 20px;border-radius:999px;z-index:90;transition:.3s;box-shadow:0 10px 30px #0006}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{text-align:center;padding:25px;background:#080509;color:#c99bad}
+@keyframes pulse{50%{transform:scale(1.08)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.cta{justify-content:center}.timeline{grid-template-columns:1fr}.timeline:before{display:none}.event{margin-bottom:22px}.gallery,.reasons{grid-template-columns:1fr 1fr}.photo-wrap{max-width:650px}.envelope{padding:25px}}
+@media(max-width:520px){.gallery,.reasons{grid-template-columns:1fr}section{padding:75px 5%}}
+</style>
+</head>
+<body>
+<div id="intro">
+  <div class="introbox">
+    <div class="introheart">♡</div>
+    <h1>Dudu & Nhomi</h1>
+    <p>I made a little world for you...</p>
+    <button id="open">Open my surprise 💗</button>
+  </div>
+</div>
+
+<div id="particles"></div>
+<nav><div class="logo">Dudu ♡ Nhomi</div><div class="navlinks"><a href="#story">Story</a><a href="#memories">Memories</a><a href="#reasons">Why you</a><a href="#letter">Letter</a><a href="#music">Song</a></div></nav>
+
+<header class="hero">
+  <div>
+    <p style="color:#ff9abd;font-weight:bold;letter-spacing:2px">17 · 10 · 2022 — ∞</p>
+    <h1>Dudu<br><span>♡</span> Nhomi</h1>
+    <p>Some people make life beautiful just by being in it. You are my favourite person, my favourite memory, and my favourite future.</p>
+    <div class="cta"><a class="btn" href="#story">Start our story ↓</a><button class="btn ghost" id="loveBtn">Click for love 💕</button></div>
+  </div>
+  <div class="photo-wrap"><img src="images/couple.jpg" alt="Dudu and Nhomi"><div class="badge">∞ together, always</div></div>
+</header>
+
+<section id="story">
+<h2 class="section-title">Our Story</h2><p class="section-sub">From one date to forever.</p>
+<div class="timeline">
+<div class="event"><div class="dot">❤️</div><h3>17/10/2022</h3><p>The day our story began.</p></div>
+<div class="event"><div class="dot">💌</div><h3>The first memories</h3><p>Little moments that started meaning everything.</p></div>
+<div class="event"><div class="dot">🌍</div><h3>Our adventures</h3><p>Places, laughs and memories I never want to forget.</p></div>
+<div class="event"><div class="dot">🥰</div><h3>Growing together</h3><p>Choosing each other through every chapter.</p></div>
+<div class="event"><div class="dot">∞</div><h3>Forever</h3><p>The best part hasn't happened yet.</p></div>
+</div>
+</section>
+
+<section id="memories" class="memories">
+<h2 class="section-title">Our Memories</h2><p class="section-sub">Tap a photo. 💗</p>
+<div class="gallery">
+<div class="memory"><img src="images/couple.jpg" alt="Memory"></div><div class="memory"><img src="images/couple.jpg" alt="Memory"></div><div class="memory"><img src="images/couple.jpg" alt="Memory"></div>
+<div class="memory"><img src="images/couple.jpg" alt="Memory"></div><div class="memory"><img src="images/couple.jpg" alt="Memory"></div><div class="memory"><img src="images/couple.jpg" alt="Memory"></div>
+</div>
+</section>
+
+<section id="reasons">
+<h2 class="section-title">Why I Love You</h2><p class="section-sub">There are more reasons than I could ever fit on a website...</p>
+<div class="reasons">
+<div class="reason card"><div class="icon">🥹</div><h3>Your smile</h3><p>Because somehow it makes everything feel a little better.</p></div>
+<div class="reason card"><div class="icon">🫶</div><h3>Your heart</h3><p>The way you care, love and make ordinary moments special.</p></div>
+<div class="reason card"><div class="icon">🤭</div><h3>Your weirdness</h3><p>Yes, even the silly little things. Especially those.</p></div>
+<div class="reason card"><div class="icon">🏡</div><h3>You feel like home</h3><p>No matter where we are, being with you feels right.</p></div>
+<div class="reason card"><div class="icon">✨</div><h3>Your magic</h3><p>You make my world brighter without even trying.</p></div>
+<div class="reason card"><div class="icon">♾️</div><h3>Simply you</h3><p>I don't need one perfect reason. I just love you.</p></div>
+</div>
+</section>
+
+<section id="letter" class="letter">
+<h2 class="section-title">A Letter For My Bobo Bol Pwincess</h2><p class="section-sub">Open your little surprise.</p>
+<div class="envelope card"><div class="seal">💌</div><div class="lettertext">I LOB U SOOO DUCKING MUCHH MY BOBOBOL PWINCESS HOPE U HAVE AN AMAZING DAY AND HAVE THE HAPPIEST GIRLFRIEND DAY🤭🤭❤️❤️❤️</div></div>
+<div class="secret"><p>There is one more thing...</p><button id="secretBtn">♡</button></div>
+</section>
+
+<section id="music" class="music">
+<h2 class="section-title">Our Song</h2><p class="section-sub">A little Howl's Moving Castle magic. 🏰</p>
+<div class="player card"><div id="disc" class="disc">💿</div><h3>Merry-Go-Round of Life</h3><p style="color:#c99bad">Howl's Moving Castle theme</p><audio id="audio" controls src="music.mp3"></audio><p style="font-size:.8rem;color:#9f7c8b">Put your legally obtained <b>music.mp3</b> beside index.html to enable the song.</p></div>
+</section>
+
+<section class="final"><div><div style="font-size:60px">💗</div><h2>Until forever.</h2><p>17/10/2022 — ∞</p><p>Forever yours,<br><b>Dudu</b></p></div></section>
+<footer>Made with ❤️ by Dudu, for Nhomi.</footer>
+
+<div id="modal" class="hide"><div class="modalbox card"><button class="close" id="close">×</button><img src="images/couple.jpg" alt="Dudu and Nhomi"></div></div>
+<div id="toast">I love you, Nhomi. ❤️</div>
+
+<script>
+const intro=document.getElementById('intro');
+document.getElementById('open').onclick=()=>{intro.style.opacity=0;setTimeout(()=>intro.remove(),900);burst(25)};
+function burst(n=15){for(let i=0;i<n;i++){let e=document.createElement('div');e.textContent=['💗','💕','❤️','✨','💖'][Math.floor(Math.random()*5)];e.style.position='fixed';e.style.left=(35+Math.random()*30)+'vw';e.style.top=(45+Math.random()*15)+'vh';e.style.zIndex=50;e.style.fontSize=(18+Math.random()*28)+'px';e.style.transition='2s';document.body.appendChild(e);requestAnimationFrame(()=>{e.style.transform=`translate(${(Math.random()-.5)*500}px,${-150-Math.random()*500}px) rotate(${Math.random()*360}deg)`;e.style.opacity=0});setTimeout(()=>e.remove(),2100)}}
+setInterval(()=>{let e=document.createElement('div');e.textContent=['♡','♥','💗','✨'][Math.floor(Math.random()*4)];e.style.position='fixed';e.style.left=Math.random()*100+'vw';e.style.bottom='-30px';e.style.zIndex=3;e.style.fontSize=(15+Math.random()*25)+'px';e.style.animation=`rise ${4+Math.random()*4}s linear`;document.getElementById('particles').appendChild(e);setTimeout(()=>e.remove(),8000)},500);
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2500)}
+document.getElementById('loveBtn').onclick=()=>{toast('I LOB U SOOO DUCKING MUCHH 🤭❤️');burst(30)};
+document.getElementById('secretBtn').onclick=()=>{burst(50);toast('SURPRISE! You are stuck with me forever. ♾️❤️')};
+document.querySelectorAll('.memory').forEach(x=>x.onclick=()=>document.getElementById('modal').classList.remove('hide'));
+document.getElementById('close').onclick=()=>document.getElementById('modal').classList.add('hide');
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')document.getElementById('modal').classList.add('hide')};
+const audio=document.getElementById('audio'),disc=document.getElementById('disc');
+audio.onplay=()=>disc.classList.add('play');audio.onpause=()=>disc.classList.remove('play');
+</script>
+</body>
+</html>
